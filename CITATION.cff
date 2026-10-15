@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this reproducibility repository, the accompanying manuscript, and the original datasets as appropriate. No publication DOI has been assigned to the manuscript in this package."
+title: "Temporal Readout and Recent-Context Sensitivity in Photovoltaic Forecasting: A Controlled Cross-Site Study"
+type: software
+repository-code: "https://github.com/litlelight/pv-readout-diagnostics"
+version: "PV-READOUT-20261015-R4"
+authors:
+  - family-names: Mi
+    given-names: Xiangchang
+    orcid: "https://orcid.org/0009-0002-9869-3572"
+    affiliation: "Chongqing Institute of Engineering, Chongqing 400056, China"
+  - family-names: Zhang
+    given-names: Yuchen
+    orcid: "https://orcid.org/0009-0001-8228-0493"
+    affiliation: "INTI International University, Nilai 71800, Negeri Sembilan, Malaysia"
+  - family-names: Liu
+    given-names: Yang
+    affiliation: "INTI International University, Nilai 71800, Negeri Sembilan, Malaysia"
+  - family-names: Li
+    given-names: Liangzheng
+    affiliation: "Nanchang Institute of Science & Technology, Nanchang 330108, Jiangxi, China"
+keywords:
+  - photovoltaic power forecasting
+  - cross-site generalization
+  - temporal readout
+  - reproducibility
