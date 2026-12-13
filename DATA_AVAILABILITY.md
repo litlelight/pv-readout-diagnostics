@@ -1,25 +1,19 @@
-# Data and evidence availability
+# Data and code availability
 
-This release redistributes code, metadata, daily sufficient statistics and reference numerical results for reviewer inspection. It does not redistribute complete provider raw sensor records. See `docs/DATASETS.md` for UNISOLAR and BR-PVGen sources and their terms. PVDAQ public records are distributed through NREL/Open Energy Data Initiative: https://data.openei.org/submissions/4568 (DOI https://doi.org/10.25984/1846021). Original acquisition URLs and SHA256 records accompany the PVDAQ metadata.
+The repository supplies the daily error sums, counts, calendar indices, masks, comparison information and reference results needed for statistical reproduction. See [dataset sources](docs/DATASETS.md), [the analysis guide](docs/REVIEW_SCOPE.md) and [the results map](docs/RESULTS_MAP.md).
 
-The reconstructed `analysis/readout_study/` folder permits CPU-only recomputation of all 432 numerical new contrast rows, including invalid-draw handling and Holm adjustments. The unavailable original global BR-PVGen domain effect remains in the reference record. Daily sums are sufficient for these metrics; they do not recreate individual-window predictions or allow new model training by themselves.
+## Original analyses
 
-## Separate full experiment evidence archive
+The [October snapshot](https://github.com/litlelight/pv-readout-diagnostics/tree/737f5c4e5a69698201bc2967669a58c401b5fd68) is the original version cited in the article. The three ZIP files are the same as in that snapshot. The root metadata and documentation describe the current study. `PACKAGE.json` supplies file sizes and SHA-256 values.
 
-- Filename: `PV_Direction2_Full_Evidence_20261014.zip`
-- SHA256: `0ea8d46d823b3fc61f7264d46fd291f7194956131ee2322bba9de4c32bc9e8eb`
-- Size: 8,803,230,553 bytes; 3,477 members.
-- Original independent acceptance: `revision/artifacts/mechanism_direction2_delivery_20261014/independent_package_acceptance.json`.
+## Additional analyses
 
-The archive includes original model weights, per-window predictions, daily artifacts, failed attempts, diagnostic evidence and frozen implementation sources. It is retained by the authors and is not included in this compact GitHub upload or asserted to have a public archival DOI. It does not contain a complete redistribution of provider raw training data. Requests for those larger experiment outputs can be directed to the corresponding author listed in `AUTHORS.md`.
+[PV_Revision_Analysis_public.zip](PV_Revision_Analysis_public.zip) contains the public counterpart of the supplementary analysis archive. Its README maps the statistical inputs and code to Sections S12–S15. The public archive removes the journal tracking identifier from the rolling-origin protocol and updates the accompanying documentation and checksums. The original parent hash remains in the historical record. The archived numerical files, analysis scripts and temporal holdout protocol are unchanged.
 
-In-package original acceptance reports retain hashes for both included and excluded evidence. An included acceptance report is not a claim that every file it references is present; `PACKAGE.json` in the upload distribution defines the actual compact payload.
+The supplement and public archive therefore have different file hashes. The public file's SHA-256 is `3ca26700af6b2a0332ce96e5691fee4e9fcacac548a3b4d1ab79cb41b0b61ca5`. The SHA-256 of the supplementary analysis archive is `0e5148a99eba49a226361d487cb9b7f607e40748862d1ef07b3a3f186df6b2c0`.
 
-## Additional-control evidence archive
+## Access to additional research materials
 
-- Filename: `PV_Additional_Controls_Corrected_20261015.zip`
-- SHA256: `2260bf65a6c003954f94924b1748e59072a30f253d4afe27039cc73ce9c72d13`
-- Size: 9,371,176,190 bytes; 2,498 scientific members independently checked against original-file SHA256, CRC and size.
-- Acceptance: `revision/artifacts/mechanism_controls_statistics_v4_20261015/delivery/independent_package_acceptance.json`.
+The released summaries support paired resampling and recalculation of the reported statistics. They do not permit reconstruction of individual forecasts or training new models. Raw sensor series are available from their providers under the applicable terms. The full training environment, trained weights and individual forecast traces are outside this distribution. Requests for these materials can be directed to the [corresponding author](AUTHORS.md), subject to the relevant data agreements.
 
-This separately retained archive contains the forty new normalized heads, twenty fixed-model control evaluations, required original comparisons, prediction/daily evidence, source and acceptance records. Canonical statistics are under `mechanism_controls_statistics_v4_20261015/statistics`. Earlier incorrect control statistics are retained only as explicitly superseded provenance. The compact release supplies the corrected 288-row reference and its sufficient-statistic matrices, not this 9.37 GB archive or complete provider data. The earlier direction-two archive above remains a separate accepted evidence collection.
+The authors retain the two original evidence archives described in the [earlier availability statement](https://github.com/litlelight/pv-readout-diagnostics/blob/737f5c4e5a69698201bc2967669a58c401b5fd68/DATA_AVAILABILITY.md). Historical hashes can identify excluded research files. The current distribution includes only the files listed in its manifest.

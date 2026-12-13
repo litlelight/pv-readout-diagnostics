@@ -1,34 +1,34 @@
 {
-  "scientific_version": "PV-READOUT-20261015-R4",
-  "scope": "essential reviewer analysis",
+  "scientific_version": "2026-12-13",
+  "scope": "Statistical reproduction and figure generation for the cross-site PV study",
   "payload": {
     "AUTHORS.md": {
-      "bytes": 843,
-      "sha256": "56176b336ece69d38be3209814eb44700d062a69fac2b4ca817793d23a885b3b"
+      "bytes": 1113,
+      "sha256": "49b6203f8fa0db16576f904bb77a0b9d9ead66481cd5666436c080224910d9f7"
     },
     "CITATION.cff": {
-      "bytes": 1224,
-      "sha256": "e5de41b6d532eb022dde5eb3d8587bede2f53ff7d22859c5a96a201904ae2162"
+      "bytes": 1477,
+      "sha256": "b47eb008ab19940e2d5e1af02a2303bfb7cb4c1b3567e1f2c84af2f2470799fc"
     },
     "DATA_AVAILABILITY.md": {
-      "bytes": 3095,
-      "sha256": "5129b1e953ebfeabc75f0811dc7aa33fd268d5295e7a26bc030b242b1f7f35d4"
+      "bytes": 2407,
+      "sha256": "5bd79b9017842cef963695a0e22a8840364007151a035d3e519041deee383114"
     },
     "FUNDING.md": {
       "bytes": 268,
       "sha256": "3a4313bd07c3b84bba8c6a1b07e44f0c9cd30a9a2e148154db957f8a8d8316d0"
     },
     "README.md": {
-      "bytes": 3799,
-      "sha256": "5748866862c1ef2e262d6fb0e6535b139e96cb9397d6980cc8a57fe530dfe18c"
+      "bytes": 3712,
+      "sha256": "d6d7fa2dd41519ceb63f38266bce3aa8d866e6fe59039880e99213b0139c10ee"
     },
     "SOURCE_PROVENANCE.json": {
       "bytes": 43490,
       "sha256": "c3b01a4cb4bcacd605579a5df7441cf7769ccd9fd7926327891eef1d3a73fdb0"
     },
     "THIRD_PARTY_NOTICES.md": {
-      "bytes": 657,
-      "sha256": "2b90cc66c8b79e28b5581ed68589c347d479383426f0d65074eae2179bc834b0"
+      "bytes": 589,
+      "sha256": "f1026a257384f10757f5a5ea90f5b6fb267ef682006deebc6899b219f21fa1ef"
     },
     "analysis/additional_controls/recompute_controls.py": {
       "bytes": 4654,
@@ -443,20 +443,20 @@
       "sha256": "8db5575fcf2b0c57a4eb5a04e6691fc611fe03441e3e28c7e51dc781f6117dbc"
     },
     "docs/CLAIMS_AND_LIMITATIONS.md": {
-      "bytes": 5570,
-      "sha256": "38dbee4680bdd71574fb3d7561f195b469ddada9d129b4961ed819a5800a4f1e"
+      "bytes": 3333,
+      "sha256": "085534228534f08c0bbeb00f8ba4c3af4f65513b381496ae80cfb1469065ddd2"
     },
     "docs/DATASETS.md": {
-      "bytes": 3093,
-      "sha256": "051766595cb2f68ad75115894cec93a275b50f626f348cc292d3228dd59c2f9e"
+      "bytes": 3488,
+      "sha256": "2b7f4d4db1f149ae30b8e072aa8a9da457df4bede3282a69172fe717111b624e"
     },
     "docs/RESULTS_MAP.md": {
-      "bytes": 1074,
-      "sha256": "037e1dc498a9d25ec44829ccf11d204967e126c7a3535bc451e1fb70a478a408"
+      "bytes": 2904,
+      "sha256": "e00134a25d87c7c688e66c69b7a6f60c9cc0a197a2e76b15dd815401f564a42d"
     },
     "docs/REVIEW_SCOPE.md": {
-      "bytes": 1896,
-      "sha256": "7b7dee6719f0781e52f0880ba0fd3f4805f6fbb28eeac6404bd27aa393d1f381"
+      "bytes": 2856,
+      "sha256": "3b3bb7f0191bf8146c74d5cda1f3668455e88b35f6ea5999604651448945672c"
     },
     "requirements-analysis.txt": {
       "bytes": 62,
@@ -631,24 +631,24 @@
   },
   "visible": {
     "AUTHORS.md": {
-      "bytes": 843,
-      "sha256": "56176b336ece69d38be3209814eb44700d062a69fac2b4ca817793d23a885b3b"
+      "bytes": 1113,
+      "sha256": "49b6203f8fa0db16576f904bb77a0b9d9ead66481cd5666436c080224910d9f7"
     },
     "CITATION.cff": {
-      "bytes": 1224,
-      "sha256": "e5de41b6d532eb022dde5eb3d8587bede2f53ff7d22859c5a96a201904ae2162"
+      "bytes": 1477,
+      "sha256": "b47eb008ab19940e2d5e1af02a2303bfb7cb4c1b3567e1f2c84af2f2470799fc"
     },
     "DATA_AVAILABILITY.md": {
-      "bytes": 3095,
-      "sha256": "5129b1e953ebfeabc75f0811dc7aa33fd268d5295e7a26bc030b242b1f7f35d4"
+      "bytes": 2407,
+      "sha256": "5bd79b9017842cef963695a0e22a8840364007151a035d3e519041deee383114"
     },
     "FUNDING.md": {
       "bytes": 268,
       "sha256": "3a4313bd07c3b84bba8c6a1b07e44f0c9cd30a9a2e148154db957f8a8d8316d0"
     },
     "README.md": {
-      "bytes": 3799,
-      "sha256": "5748866862c1ef2e262d6fb0e6535b139e96cb9397d6980cc8a57fe530dfe18c"
+      "bytes": 3712,
+      "sha256": "d6d7fa2dd41519ceb63f38266bce3aa8d866e6fe59039880e99213b0139c10ee"
     },
     "requirements-analysis.txt": {
       "bytes": 62,
@@ -663,24 +663,24 @@
       "sha256": "02e0d5c3c4bceda844be0d6ea5c03c2bf7c69022449a0eb8fddd8d7edc7aa8b8"
     },
     "THIRD_PARTY_NOTICES.md": {
-      "bytes": 657,
-      "sha256": "2b90cc66c8b79e28b5581ed68589c347d479383426f0d65074eae2179bc834b0"
+      "bytes": 589,
+      "sha256": "f1026a257384f10757f5a5ea90f5b6fb267ef682006deebc6899b219f21fa1ef"
     },
     "docs/CLAIMS_AND_LIMITATIONS.md": {
-      "bytes": 5570,
-      "sha256": "38dbee4680bdd71574fb3d7561f195b469ddada9d129b4961ed819a5800a4f1e"
+      "bytes": 3333,
+      "sha256": "085534228534f08c0bbeb00f8ba4c3af4f65513b381496ae80cfb1469065ddd2"
     },
     "docs/DATASETS.md": {
-      "bytes": 3093,
-      "sha256": "051766595cb2f68ad75115894cec93a275b50f626f348cc292d3228dd59c2f9e"
+      "bytes": 3488,
+      "sha256": "2b7f4d4db1f149ae30b8e072aa8a9da457df4bede3282a69172fe717111b624e"
     },
     "docs/RESULTS_MAP.md": {
-      "bytes": 1074,
-      "sha256": "037e1dc498a9d25ec44829ccf11d204967e126c7a3535bc451e1fb70a478a408"
+      "bytes": 2904,
+      "sha256": "e00134a25d87c7c688e66c69b7a6f60c9cc0a197a2e76b15dd815401f564a42d"
     },
     "docs/REVIEW_SCOPE.md": {
-      "bytes": 1896,
-      "sha256": "7b7dee6719f0781e52f0880ba0fd3f4805f6fbb28eeac6404bd27aa393d1f381"
+      "bytes": 2856,
+      "sha256": "3b3bb7f0191bf8146c74d5cda1f3668455e88b35f6ea5999604651448945672c"
     },
     "analysis/additional_controls/recompute_controls.py": {
       "bytes": 4654,
@@ -705,6 +705,17 @@
     "analysis/review_addendum/verify_addendum.py": {
       "bytes": 3469,
       "sha256": "8db5575fcf2b0c57a4eb5a04e6691fc611fe03441e3e28c7e51dc781f6117dbc"
+    },
+    "reproduce.py": {
+      "bytes": 3429,
+      "sha256": "f23155b928cb24ea7d43dafbee8ad5c43354e0d3fa243fbbf3e421c793cd800f"
     }
+  },
+  "base_commit": "737f5c4e5a69698201bc2967669a58c401b5fd68",
+  "title": "Temporal Readout in Cross-Site Photovoltaic Forecasting Under Changes in Horizon and Input Availability",
+  "additional_analysis": {
+    "file": "PV_Revision_Analysis_public.zip",
+    "bytes": 4394962,
+    "sha256": "3ca26700af6b2a0332ce96e5691fee4e9fcacac548a3b4d1ab79cb41b0b61ca5"
   }
 }
