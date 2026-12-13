@@ -35,14 +35,6 @@ experiments/unisolar/raw/unisolar/unisolar/
 └── Monthly_Summary_Solar.csv
 ```
 
-You can use:
-
-```bash
-python scripts/download_unisolar.py
-```
-
-The script requires a working Kaggle CLI account/credential setup and will copy the three required files into the exact frozen-code layout.
-
 ---
 
 ## 2. BR-PVGen
@@ -78,18 +70,14 @@ experiments/br_pvgen/raw/br_pvgen/
     └── PS_051.csv
 ```
 
-Use:
+The study uses the version 1 inverter field `total_active_power_w` in watts, excluding provider-flagged interpolations. The time grid does not establish when an aggregate reached an operator. See the [dataset paper](https://doi.org/10.1109/ACCESS.2026.3744444).
 
-```bash
-python scripts/download_brpvgen.py
-```
+## 3. PVDAQ
 
-The script downloads the two required files from the Zenodo record, verifies SHA-256, and extracts the inverter archive.
+The US Photovoltaic Data Acquisition records are distributed through the [Open Energy Data Initiative](https://data.openei.org/submissions/4568), [DOI 10.25984/1846021](https://doi.org/10.25984/1846021). The analysis uses the seven eligible systems described in Supplementary Table S2. Four provide fitting and validation data. Three serve as targets.
 
----
+For the 2020 analysis at site 9068, the archive supplies the channel, capacity, eligibility criteria, source fingerprint and timing conventions in `records/holdout/protocol.json`. The date-block calculations use daily aggregate statistics.
 
-## 3. Why raw data are omitted from GitHub
+## Using the data
 
-- Dataset licensing remains with the original providers.
-- The raw archives are large and unnecessary for source-code distribution.
-- Reproducibility is improved by recording canonical download locations plus frozen checksums rather than silently redistributing copies.
+Provider access terms apply to the original datasets. The layouts above document the source data used for training. The statistical reproduction commands require only the files already in this repository.
