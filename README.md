@@ -17,7 +17,7 @@ After dependency installation the analysis runs offline on the CPU. Leave Python
 
 | Output | Contents |
 |---|---|
-| `pv_results/figures/` | Figures 3–8 for the current article |
+| `pv_results/figures/` | Six PDF files for Figures 3–8, directly in this directory |
 | `pv_results/original/` | Original statistical comparisons, restored materials and earlier plots |
 | `pv_results/additional/` | Rolling-origin estimates, paired daylight gaps, plant-level errors in kW, temporal holdout and inference timing summaries |
 

@@ -59,9 +59,9 @@ def main():
     figures = target / "figures"
     run(ROOT / "run_review.py", "--out", original)
     run(extra / "run_all.py")
-    run(extra / "render_readout.py", "--materials", original / "materials", "--out", figures)
+    run(extra / "render_readout.py", "--materials", original / "materials", "--out", target)
     initial = json.loads((original / "REVIEW_VERIFICATION.json").read_text(encoding="utf-8"))
-    pdfs = sorted(p.name for p in figures.rglob("*.pdf"))
+    pdfs = sorted(p.name for p in figures.glob("*.pdf"))
     if initial["state"] != "passed" or len(pdfs) != 6:
         raise RuntimeError("Incomplete statistics or plots")
     report = {"state": "passed", "verified_additional_files": len(files),

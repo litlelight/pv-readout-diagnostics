@@ -10,7 +10,7 @@ The [October snapshot](https://github.com/litlelight/pv-readout-diagnostics/tree
 
 [PV_Revision_Analysis_public.zip](PV_Revision_Analysis_public.zip) contains the public counterpart of the supplementary analysis archive. Its README maps the statistical inputs and code to Sections S12–S15. The public archive removes the journal tracking identifier from the rolling-origin protocol and updates the accompanying documentation and checksums. The original parent hash remains in the historical record. The archived numerical files, analysis scripts and temporal holdout protocol are unchanged.
 
-The supplement and public archive therefore have different file hashes. The public file's SHA-256 is `3ca26700af6b2a0332ce96e5691fee4e9fcacac548a3b4d1ab79cb41b0b61ca5`. The SHA-256 of the supplementary analysis archive is `0e5148a99eba49a226361d487cb9b7f607e40748862d1ef07b3a3f186df6b2c0`.
+The supplement and public archive therefore have different file hashes. The public file's SHA-256 is `3ca26700af6b2a0332ce96e5691fee4e9fcacac548a3b4d1ab79cb41b0b61ca5`. The SHA-256 of the supplementary analysis archive is `14ce3410b583ad7b9b5fdbb3956bbe3abeeb00cf05f73883089fa104aa929d41`.
 
 ## Access to additional research materials
 
